@@ -30,7 +30,7 @@
       <li><a href="#teaching">Mentorship</a></li>
       <li><a href="#news">News</a></li>
     </ul>
-    <a class="nav-cta" href="mailto:adegbijiquadri@gmail.com">
+    <a class="nav-cta" href="mailto:adegbijilanre@gmail.com">
       Get in touch
       <span class="nav-cta-icon" aria-hidden="true">
         <svg viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H5.5M12 4V10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -71,7 +71,7 @@
               <svg viewBox="0 0 16 16" fill="none"><path d="M8 3v8m0 0l3.2-3.2M8 11L4.8 7.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>
           </a>
-          <a class="btn btn-ghost" href="mailto:adegbijiquadri@gmail.com">
+          <a class="btn btn-ghost" href="mailto:adegbijilanre@gmail.com">
             Email me
             <span class="btn-icon" aria-hidden="true">
               <svg viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H5.5M12 4V10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -90,7 +90,7 @@
           <a href="https://twitter.com/oladegbiji" target="_blank" rel="noopener" aria-label="X / Twitter">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.2L24 22.85h-7.4l-5.8-7.58-6.63 7.58H.5l8.6-9.83L0 1.15h7.6l5.24 6.93 6.06-6.93Zm-1.3 19.5h2.04L6.5 3.24H4.3l13.3 17.4Z"/></svg>
           </a>
-          <a href="mailto:adegbijiquadri@gmail.com" aria-label="Email">
+          <a href="mailto:adegbijilanre@gmail.com" aria-label="Email">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>
           </a>
         </div>
@@ -282,7 +282,11 @@
             </div>
             <h3>QuantCore.ai</h3>
             <p class="project-sub">Real-time financial analytics platform</p>
-            <p>Refactored the platform from REST polling to WebSockets and Redis streaming, slashing market-data latency from seconds to under 50ms. Designed high-performance PostgreSQL analytical queries and fault-tolerant AWS Docker environments with 99.9% uptime.</p>
+            <dl class="case">
+              <div class="case-row"><dt>Problem</dt><dd>Market data arrived by REST polling, so analytics lagged seconds behind the market.</dd></div>
+              <div class="case-row"><dt>Built</dt><dd>WebSocket + Redis streaming ingestion, rewritten PostgreSQL analytical queries and a fault-tolerant AWS Docker deployment.</dd></div>
+              <div class="case-row"><dt>Result</dt><dd>Latency from seconds to under 50ms, holding 99.9% uptime.</dd></div>
+            </dl>
             <div class="tags"><span class="tag">Python</span><span class="tag">WebSockets</span><span class="tag">Redis</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">AWS</span></div>
           </div>
         </div>
@@ -297,7 +301,11 @@
             </div>
             <h3>create-quadstack</h3>
             <p class="project-sub">Cloud-native backend CLI · NPM registry</p>
-            <p>Authored and published an open-source CLI boilerplate package that automates initialization of scalable cloud-native backend environments with pre-integrated Docker, TypeScript, testing and database migrations.</p>
+            <dl class="case">
+              <div class="case-row"><dt>Problem</dt><dd>Every new backend repeated the same wiring: Docker, TypeScript, tests, database migrations.</dd></div>
+              <div class="case-row"><dt>Built</dt><dd>An open-source CLI that initializes a scalable cloud-native backend environment in one command.</dd></div>
+              <div class="case-row"><dt>Result</dt><dd>Reusable production setup published on the NPM registry for any developer to install.</dd></div>
+            </dl>
             <div class="tags"><span class="tag">Node.js</span><span class="tag">TypeScript</span><span class="tag">CLI</span><span class="tag">NPM</span><span class="tag">Docker</span></div>
             <div class="project-links">
               <a class="link-btn" href="https://www.npmjs.com/package/create-quadstack" target="_blank" rel="noopener">NPM package
@@ -317,7 +325,11 @@
             </div>
             <h3>B&eacute;beNestoria</h3>
             <p class="project-sub">Modern e-commerce platform</p>
-            <p>Architected the backend with Next.js API routes, ORPC and PostgreSQL supporting 5,000+ monthly active users. Cut cloud costs by moving serverless SSE polling to Supabase Realtime, and used ISR to speed up product pages by over 50%.</p>
+            <dl class="case">
+              <div class="case-row"><dt>Problem</dt><dd>Serverless SSE polling was inflating cloud costs while product pages loaded slowly.</dd></div>
+              <div class="case-row"><dt>Built</dt><dd>Next.js API backend with ORPC and PostgreSQL, realtime moved to Supabase Realtime, ISR for product pages.</dd></div>
+              <div class="case-row"><dt>Result</dt><dd>5,000+ monthly active users served, cloud costs down and pages over 50% faster.</dd></div>
+            </dl>
             <div class="tags"><span class="tag">Next.js</span><span class="tag">ORPC</span><span class="tag">PostgreSQL</span><span class="tag">Supabase</span><span class="tag">ISR</span></div>
           </div>
         </div>
@@ -332,7 +344,11 @@
             </div>
             <h3>Liftzor Freight</h3>
             <p class="project-sub">High-throughput logistics engine</p>
-            <p>Designed the dispatch and shipment-tracking backend with RESTful APIs, Redis caching and PostgreSQL on AWS EC2 &mdash; handling 50,000+ daily operational tracking requests with zero transaction loss.</p>
+            <dl class="case">
+              <div class="case-row"><dt>Problem</dt><dd>Dispatch and shipment tracking had to absorb tens of thousands of requests a day without losing a transaction.</dd></div>
+              <div class="case-row"><dt>Built</dt><dd>RESTful dispatch and tracking APIs with Redis caching and PostgreSQL on AWS EC2.</dd></div>
+              <div class="case-row"><dt>Result</dt><dd>50,000+ daily tracking requests handled with zero transaction loss.</dd></div>
+            </dl>
             <div class="tags"><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">AWS EC2</span><span class="tag">REST</span></div>
           </div>
         </div>
@@ -398,6 +414,73 @@
     </div>
   </section>
 
+  <!-- ── Work with me ──────────────────────────────────────── -->
+  <section class="section" id="work-with-me">
+    <div class="section-head">
+      <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Work with me</p>
+      <h2>What I can <em>take off your plate</em></h2>
+    </div>
+
+    <div class="work-grid">
+
+      <div class="work-offers">
+        <article class="offer" data-reveal>
+          <span class="offer-index">01</span>
+          <div>
+            <h3>Ship an AI feature to production</h3>
+            <p>Take an idea from prototype to a reliable endpoint &mdash; LLM pipelines, agent tooling, evaluation and observability included.</p>
+          </div>
+        </article>
+        <article class="offer" data-reveal>
+          <span class="offer-index">02</span>
+          <div>
+            <h3>Rescue or scale a backend</h3>
+            <p>Architecture review, performance tuning, streaming/event-driven rebuilds and PostgreSQL query optimization for systems under real load.</p>
+          </div>
+        </article>
+        <article class="offer" data-reveal>
+          <span class="offer-index">03</span>
+          <div>
+            <h3>Cut your cloud bill</h3>
+            <p>AWS / GCP audit, right-sizing, containerization and CI/CD automation &mdash; I have done the 30%-cost-reduction version of this before.</p>
+          </div>
+        </article>
+        <article class="offer" data-reveal>
+          <span class="offer-index">04</span>
+          <div>
+            <h3>Build data pipelines or train your team</h3>
+            <p>Ingestion, orchestration and dashboards &mdash; or structured training in backend architecture and data science for your engineers.</p>
+          </div>
+        </article>
+      </div>
+
+      <aside class="avail-card" data-reveal>
+        <div class="avail-shell">
+          <div class="avail-core">
+            <div class="avail-status">
+              <span class="avail-dot" aria-hidden="true"></span>
+              Available for work
+            </div>
+            <dl class="avail-list">
+              <div class="avail-row"><dt>Engagements</dt><dd>Contract, consulting or full-time</dd></div>
+              <div class="avail-row"><dt>Timezone</dt><dd>WAT (UTC+1) &mdash; overlaps EU and US East Coast mornings</dd></div>
+              <div class="avail-row"><dt>Reply time</dt><dd>Within 24 hours</dd></div>
+              <div class="avail-row"><dt>Rate</dt><dd>On request &mdash; scoped per project</dd></div>
+            </dl>
+            <a class="btn btn-primary btn-block" href="mailto:adegbijilanre@gmail.com?subject=Project%20inquiry">
+              Start a project
+              <span class="btn-icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H5.5M12 4V10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </a>
+            <p class="avail-note">Prefer LinkedIn? <a href="https://www.linkedin.com/in/adegbiji/" target="_blank" rel="noopener">Message me there</a>.</p>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
   <!-- ── Mentorship ─────────────────────────────────────────── -->
   <section class="section" id="teaching">
     <div class="section-head">
@@ -432,8 +515,8 @@
       <h2 class="footer-title">Let's build something<br><em>that ships.</em></h2>
       <p class="footer-sub">Open to Senior Backend &amp; Cloud Architecture roles, distributed systems consulting, technical mentorship and healthcare ML research collaborations.</p>
       <div class="footer-actions">
-        <a class="btn btn-primary" href="mailto:adegbijiquadri@gmail.com">
-          adegbijiquadri@gmail.com
+        <a class="btn btn-primary" href="mailto:adegbijilanre@gmail.com">
+          adegbijilanre@gmail.com
           <span class="btn-icon" aria-hidden="true">
             <svg viewBox="0 0 16 16" fill="none"><path d="M4 12L12 4M12 4H5.5M12 4V10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </span>

@@ -35,6 +35,26 @@ document.addEventListener('DOMContentLoaded', () => {
     load(path).then(fn).catch(e => console.error(`Failed to load ${path}:`, e))
   );
 
+  // scroll-reveal entries
+  const revealEls = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window) {
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    revealEls.forEach(el => revealObserver.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in'));
+  }
+
+  // footer year
+  const yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
   // active nav highlight
   const navSections = document.querySelectorAll('.section[id]');
   const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
